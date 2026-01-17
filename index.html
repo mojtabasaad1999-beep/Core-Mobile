@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE Mobile | Phones · Accessories · Repairs | Kfarjoz, Nabatieh</title>
+    <meta name="description" content="CORE Mobile - Your trusted mobile phone store in Kfarjoz, Nabatieh, Lebanon. Quality smartphones, accessories, and expert repair services by Mohammad Hamze.">
+    <meta name="author" content="CORE Mobile">
+    <meta name="keywords" content="mobile phones, phone repair, Nabatieh, Lebanon, phone accessories, CORE Mobile, Kfarjoz">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="CORE Mobile | Phones · Accessories · Repairs">
+    <meta property="og:description" content="Your trusted mobile phone store in Kfarjoz, Nabatieh. Quality smartphones, accessories, and expert repairs.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">CORE <span class="accent">Mobile</span></a>
+            
+            <div class="nav-links" id="navLinks">
+                <button onclick="scrollToSection('#about')">About</button>
+                <button onclick="scrollToSection('#products')">Products</button>
+                <button onclick="scrollToSection('#repairs')">Repairs</button>
+                <button onclick="scrollToSection('#contact')">Contact</button>
+            </div>
+            
+            <a href="tel:+96171544363" class="btn btn-primary nav-cta">
+                <i data-lucide="phone"></i>
+                Call Now
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()">
+                <i data-lucide="menu" id="menuIcon"></i>
+                <i data-lucide="x" id="closeIcon" style="display: none;"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button onclick="scrollToSection('#about')">About</button>
+            <button onclick="scrollToSection('#products')">Products</button>
+            <button onclick="scrollToSection('#repairs')">Repairs</button>
+            <button onclick="scrollToSection('#contact')">Contact</button>
+            <a href="tel:+96171544363" class="btn btn-primary mobile-cta">
+                <i data-lucide="phone"></i>
+                Call Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-overlay-gradient"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <!-- Badge -->
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    <span>Your Trusted Mobile Partner in Nabatieh</span>
+                </div>
+                
+                <!-- Main Heading -->
+                <h1 class="hero-title animate-fade-up delay-1">
+                    CORE <span class="accent">Mobile</span>
+                </h1>
+                
+                <p class="hero-subtitle animate-fade-up delay-2">
+                    Phones · Accessories · Repairs
+                </p>
+                
+                <p class="hero-description animate-fade-up delay-3">
+                    Everything your phone needs in one place. Quality products, expert repairs, and friendly service you can trust.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="hero-buttons animate-fade-up delay-4">
+                    <a href="tel:+96171544363" class="btn btn-hero">
+                        <i data-lucide="phone"></i>
+                        Call Now
+                    </a>
+                    <a href="https://maps.google.com/?q=Kfarjoz,+Nabatieh,+Lebanon" target="_blank" class="btn btn-hero-outline">
+                        <i data-lucide="map-pin"></i>
+                        Visit Our Store
+                    </a>
+                    <a href="https://wa.me/+96171544363" target="_blank" class="btn btn-dark hide-mobile">
+                        <i data-lucide="message-circle"></i>
+                        WhatsApp
+                    </a>
+                </div>
+                
+                <!-- Location Info -->
+                <div class="hero-location animate-fade-up delay-4">
+                    <i data-lucide="map-pin"></i>
+                    <span>Kfarjoz, Nabatieh, Lebanon</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Warm Glow Effect -->
+        <div class="warm-glow"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Owner Photo -->
+                <div class="about-photo">
+                    <div class="photo-frame-1"></div>
+                    <div class="photo-frame-2"></div>
+                    <div class="photo-wrapper">
+                        <img src="core-mobile owner.jpeg" alt="Mohammad Hamze - Owner of CORE Mobile">
+                        <div class="photo-overlay"></div>
+                    </div>
+                    <div class="owner-badge">
+                        <p class="owner-name">Mohammad Hamze</p>
+                        <p class="owner-title">Founder & Owner</p>
+                    </div>
+                </div>
+                
+                <!-- Content -->
+                <div class="about-content">
+                    <div class="section-badge">
+                        <span class="badge-dot"></span>
+                        <span>About Us</span>
+                    </div>
+                    
+                    <h2 class="section-title">
+                        Your Trusted Local <span class="primary">Mobile Store</span>
+                    </h2>
+                    
+                    <div class="about-text">
+                        <p>
+                            <strong>CORE Mobile</strong> is a trusted local mobile phone store located in the heart of Kfarjoz, Nabatieh. Founded and managed by <strong>Mohammad Hamze</strong>, our store focuses on providing high-quality phones, accessories, and reliable repair services with honesty and care.
+                        </p>
+                        <p>
+                            We believe in building lasting relationships with our customers through exceptional service. Whether you're looking for the latest smartphone, need a quick repair, or want quality accessories, we're here to help.
+                        </p>
+                        <p>
+                            Our goal is to offer customers the <strong>best products, fair prices, and fast service</strong> they can trust. Visit us today and experience the CORE Mobile difference.
+                        </p>
+                    </div>
+                    
+                    <!-- Trust Indicators -->
+                    <div class="trust-stats">
+                        <div class="stat-card">
+                            <p class="stat-number">2+</p>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="stat-number">100+</p>
+                            <p class="stat-label">Happy Customers</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="stat-number">100%</p>
+                            <p class="stat-label">Quality Assured</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products section" id="products">
+        <div class="container">
+            <!-- Header -->
+            <div class="section-header">
+                <div class="section-badge dark">
+                    <span class="badge-dot"></span>
+                    <span>Our Products</span>
+                </div>
+                <h2 class="section-title">Everything Your Phone Needs</h2>
+                <p class="section-description">
+                    From the latest smartphones to essential accessories, we've got you covered with quality products and fair prices.
+                </p>
+            </div>
+            
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <h3>Smartphones</h3>
+                    <p>New & used phones from top brands at competitive prices</p>
+                    <div class="product-link">
+                        <span>View products</span>
+                        <span>→</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i data-lucide="cable"></i>
+                    </div>
+                    <h3>Chargers & Cables</h3>
+                    <p>Original and high-quality charging solutions</p>
+                    <div class="product-link">
+                        <span>View products</span>
+                        <span>→</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i data-lucide="headphones"></i>
+                    </div>
+                    <h3>Headphones & Speakers</h3>
+                    <p>Premium audio accessories for every budget</p>
+                    <div class="product-link">
+                        <span>View products</span>
+                        <span>→</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i data-lucide="speaker"></i>
+                    </div>
+                    <h3>Bluetooth Speakers</h3>
+                    <p>Portable speakers with powerful sound quality</p>
+                    <div class="product-link">
+                        <span>View products</span>
+                        <span>→</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i data-lucide="battery-charging"></i>
+                    </div>
+                    <h3>Power Banks</h3>
+                    <p>Keep your devices charged on the go</p>
+                    <div class="product-link">
+                        <span>View products</span>
+                        <span>→</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i data-lucide="shield"></i>
+                    </div>
+                    <h3>Cases & Protection</h3>
+                    <p>Screen protectors and phone covers for all models</p>
+                    <div class="product-link">
+                        <span>View products</span>
+                        <span>→</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Repairs Section -->
+    <section class="repairs section" id="repairs">
+        <div class="repairs-pattern"></div>
+        <div class="container">
+            <div class="repairs-grid">
+                <!-- Content -->
+                <div class="repairs-content">
+                    <div class="section-badge light">
+                        <i data-lucide="wrench"></i>
+                        <span>Repair Services</span>
+                    </div>
+                    
+                    <h2 class="section-title light">
+                        Expert Phone <span class="accent">Repairs</span>
+                    </h2>
+                    
+                    <p class="repairs-description">
+                        From cracked screens to battery issues, our skilled technicians provide fast, reliable repairs for all phone brands. Trust CORE Mobile for quality service.
+                    </p>
+                    
+                    <!-- Benefits -->
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <i data-lucide="check-circle"></i>
+                            <span>Fast turnaround time</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="check-circle"></i>
+                            <span>Quality parts guaranteed</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="check-circle"></i>
+                            <span>Experienced technicians</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="check-circle"></i>
+                            <span>Fair & transparent pricing</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="check-circle"></i>
+                            <span>All brands supported</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i data-lucide="check-circle"></i>
+                            <span>Warranty on repairs</span>
+                        </div>
+                    </div>
+                    
+                    <a href="tel:+96171544363" class="btn btn-hero">
+                        Book a Repair
+                    </a>
+                </div>
+                
+                <!-- Services Grid -->
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="monitor-smartphone"></i>
+                        </div>
+                        <h3>Screen Replacement</h3>
+                        <p>Cracked or broken screen? We fix all phone models with quality parts.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="battery"></i>
+                        </div>
+                        <h3>Battery Replacement</h3>
+                        <p>Restore your phone's battery life with genuine replacements.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="plug"></i>
+                        </div>
+                        <h3>Charging Port Repair</h3>
+                        <p>Fix charging issues and port damage for reliable connectivity.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="refresh-cw"></i>
+                        </div>
+                        <h3>Software Issues</h3>
+                        <p>System updates, data recovery, and performance optimization.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <!-- Header -->
+            <div class="section-header">
+                <div class="section-badge">
+                    <i data-lucide="map-pin"></i>
+                    <span>Contact Us</span>
+                </div>
+                <h2 class="section-title">Visit Us Today</h2>
+                <p class="section-description">
+                    We're located in the heart of Kfarjoz, Nabatieh. Drop by or give us a call!
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Cards -->
+                <div class="contact-cards">
+                    <!-- Location Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon wood">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Our Location</h3>
+                            <p>Kfarjoz, Nabatieh, Lebanon</p>
+                            <a href="https://maps.google.com/?q=Kfarjoz,+Nabatieh,+Lebanon" target="_blank" class="contact-link">
+                                Get Directions →
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon accent">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Phone Number</h3>
+                            <a href="tel:+96171544363" class="phone-link">+961 71 544 363</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Hours Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon dark">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Store Hours</h3>
+                            <p>Monday - Saturday: 9:00 AM - 8:00 PM</p>
+                            <p>Sunday: 10:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="contact-buttons">
+                        <a href="tel:+96171544363" class="btn btn-primary">
+                            <i data-lucide="phone"></i>
+                            Call Now
+                        </a>
+                        <a href="https://wa.me/+96171544363" target="_blank" class="btn btn-wood">
+                            <i data-lucide="message-circle"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Map -->
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.123456789!2d35.5!3d33.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDIxJzAwLjAiTiAzNcKwMzAnMDAuMCJF!5e0!3m2!1sen!2slb!4v1234567890!5m2!1sen!2slb"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="CORE Mobile Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <h3>CORE <span class="accent">Mobile</span></h3>
+                    <p>Phones · Accessories · Repairs</p>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <a href="tel:+96171544363">
+                        <i data-lucide="phone"></i>
+                        <span>+961 71 544 363</span>
+                    </a>
+                    <div class="footer-location">
+                        <i data-lucide="map-pin"></i>
+                        <span>Kfarjoz, Nabatieh, Lebanon</span>
+                    </div>
+                </div>
+                
+                <!-- Copyright -->
+                <div class="footer-copyright">
+                    <p>© <span id="currentYear"></span> CORE Mobile</p>
+                    <p>All rights reserved</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <p>Your trusted mobile partner in Nabatieh</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
